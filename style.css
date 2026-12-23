@@ -1,0 +1,73 @@
+#calculator{
+    width: 450px;
+    height: 600px;
+    background-color: #222222;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 5%;
+}
+#screen{
+    background-color: #303030;
+    height: 100px;
+    width: 430px;
+    justify-self: center;
+    position: relative;
+    margin-top: 15px;
+    margin-left: 10px;
+    border-radius: 5%;
+}
+#buttons{
+    height: 390px;
+    width: 430px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+.button{
+    background-color: #3a3a3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: #7c7c7c;
+    border-radius: 13%;
+}
+#screen {
+    /* إضافة هذه الخصائص لتنسيق النص داخل الشاشة */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-size: 40px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.button {
+    /* إضافة هذه الخصائص لتجربة مستخدم أفضل */
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.1s;
+}
+
+.button:hover {
+    background-color: #4a4a4a;
+}
+
+.button:active {
+    background-color: #5a5a5a;
+}
+#calculator {
+    min-width: 280px;
+    max-width: 450px;
+}
+
+#screen,
+#buttons {
+    max-width: 100%;
+}
